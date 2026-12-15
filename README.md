@@ -95,7 +95,7 @@ status  Issued or Returned
  Automatic database table creation.
  Database migration support for the returned_quantity column.
 
-## 7. How to Run the Project
+7. How to Run the Project
 
 Follow these steps to execute the application.
 
